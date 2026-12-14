@@ -68,3 +68,45 @@ Learned how to create custom objects, lookup relationships, picklist fields, num
 Day 3 – Continuing the TalentBridge Salesforce project.
 
 #PermiesIntelliSF30 #Salesforce #SalesforceDeveloper
+### DAY-2 Ended
+
+
+## Day 3/30 – Candidates and Applications
+
+### Objective
+Build a Candidate and Application management system using Salesforce and establish a many-to-many relationship between Candidates and Job Openings.
+
+### Tasks Completed
+- Created Candidate custom object (`Candidate__c`).
+- Added Email, Phone and Total Experience fields.
+- Created Application custom object (`Application__c`).
+- Configured Application Number using Auto Number (`APP-{0000}`).
+- Created Master-Detail relationships with Candidate and Job Opening.
+- Added Stage picklist with Applied, Screening, Interview, Offered, Hired and Rejected.
+- Created Applicant Count Roll-Up Summary field on Job Opening.
+
+### Sample Records
+| Candidate | Experience | Applied Job |
+|---|---:|---|
+| Priya Sharma | 3 years | Salesforce Developer |
+| Arjun Reddy | 1.5 years | QA Engineer |
+| Sneha Rao | 0 years | QA Engineer |
+
+### Applicant Count Verification
+- Salesforce Developer: 1 applicant.
+- QA Engineer: 2 applicants.
+
+### What I Learned
+- A junction object connects two objects in a many-to-many relationship.
+- Master-Detail relationships establish parent-child relationships.
+- Auto Number generates unique record numbers automatically.
+- Roll-Up Summary fields calculate information from related child records.
+
+### Bonus Learning
+A standard Roll-Up Summary field cannot be created on Account to count Job Openings because the Account–Job Opening relationship is Lookup, not Master-Detail.
+
+### Day 3 Outcome
+Created a Candidate and Application management structure and configured an automatic applicant count for each Job Opening.
+
+### Next
+Day 4 – Continue building the TalentBridge recruitment solution.
