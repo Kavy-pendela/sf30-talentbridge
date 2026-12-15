@@ -110,3 +110,42 @@ Created a Candidate and Application management structure and configured an autom
 
 ### Next
 Day 4 – Continue building the TalentBridge recruitment solution.
+### DAY-3 Ended
+
+
+## Day 4/30 – Rules That Protect the Data
+
+### Objective
+Protect TalentBridge data using Salesforce Validation Rules and Cross-Object Formula fields.
+
+### Tasks Completed
+
+**1. No Negative Experience**
+- Created validation rule: `Experience_Not_Negative`.
+- Formula: `Total_Experience__c < 0`.
+- Error message: Experience cannot be negative.
+
+**2. No Applications for Closed Jobs**
+- Created validation rule: `Job_Must_Be_Open`.
+- Used `ISNEW()` and `ISPICKVAL()` to check the related Job Opening status.
+- Prevents new applications for closed jobs.
+
+**3. Meets Experience**
+- Created Formula field: `Meets_Experience__c`.
+- Return type: Checkbox.
+- Formula: `Candidate__r.Total_Experience__c >= Job_Opening__r.Min_Experience__c`.
+
+### What I Learned
+- Validation Rules prevent incorrect data from being saved.
+- Cross-Object Formulas access fields from related objects.
+- `ISNEW()` checks whether a record is newly created.
+- `ISPICKVAL()` checks a picklist value.
+
+### Bonus Learning
+ISNEW() ensures the closed-job validation rule blocks new applications but allows existing applications to be updated.
+
+### Day 4 Outcome
+Configured validation rules and a cross-object formula to protect recruitment data and check candidate experience against job requirements.
+
+### Next
+Day 5 – Continue building TalentBridge.
