@@ -149,3 +149,53 @@ Configured validation rules and a cross-object formula to protect recruitment da
 
 ### Next
 Day 5 – Continue building TalentBridge.
+###DAY-4 Ended.
+
+
+## Day 5/30 – Recruiters and Hiring Managers
+
+### Objective
+Configure user access and permissions in Salesforce for Hiring Managers and Recruiters.
+
+### Tasks Completed
+
+1. Created a Hiring Manager user with a Standard User profile.
+2. Configured Field-Level Security for the Application Stage field.
+3. Made the Stage field Read-Only for the Hiring Manager.
+4. Created a permission set named `TB Hiring Manager`.
+5. Granted Read access to Job Opening, Candidate, and Application objects.
+6. Assigned the TB Hiring Manager permission set to the Hiring Manager user.
+7. Created another permission set named `TB Recruiter`.
+8. Granted Read, Create, and Edit permissions on Job Opening, Candidate, and Application objects.
+9. Granted Edit Access to the Application Stage field.
+10. Tested the different access levels by logging in as the Hiring Manager.
+11. Removed the TB Recruiter permission set after testing.
+
+### What I Learned
+
+- Profiles provide the baseline permissions for users.
+- Field-Level Security controls whether users can view or edit specific fields.
+- Permission Sets provide additional permissions to users.
+- Administrators can assign multiple permission sets to the same user.
+- Different users can have different levels of access based on their job responsibilities.
+
+### Bonus Learning
+
+Companies prefer Permission Sets because they can grant additional permissions to different users without creating and maintaining many separate profiles.
+
+### Key Salesforce Concepts
+
+- User Management
+- Profiles
+- Permission Sets
+- Field-Level Security (FLS)
+- Object Permissions
+- User Access Management
+
+### Day 5 Outcome
+
+Practiced configuring user access in Salesforce by creating Hiring Manager and Recruiter permission sets and testing their different access levels.
+
+### Next
+
+Day 6 – Continue building the TalentBridge recruitment management application.
