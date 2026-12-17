@@ -199,3 +199,37 @@ Practiced configuring user access in Salesforce by creating Hiring Manager and R
 ### Next
 
 Day 6 – Continue building the TalentBridge recruitment management application.
+###DAY-5 Ended
+
+
+## Day 6/30 – Interview Reminder Flow
+
+### Objective
+Automate interview scheduling reminders using a Salesforce Record-Triggered Flow.
+
+### Work Completed
+- Created a Record-Triggered Flow on the Application object.
+- Set up the flow to identify Applications entering the Interview stage.
+- Added a Create Records element to create a Task.
+- Created a Formula Resource named `Interview_Due_Date`.
+- Used the formula `TODAY() + 2` to calculate the due date.
+- Configured the flow structure with Start, Create Records, and End elements.
+
+### What I Learned
+- Record-Triggered Flows automate actions when records are created or updated.
+- Create Records elements can automatically create Salesforce records.
+- `$Record.Id` refers to the record that triggered the flow.
+- Formula Resources help calculate dates dynamically.
+- Entry conditions control when a flow runs.
+
+### Challenge Faced
+I faced an issue while updating Priya Sharma's Application to the Interview stage. I am working on resolving the issue and verifying the automatic Task creation.
+
+### Next Steps
+- Verify the Task creation.
+- Confirm the Task priority, assigned user, and due date.
+- Test that duplicate Tasks are not created.
+- Complete the flow testing.
+
+### Day 6 Outcome
+Built the initial structure of an Interview Reminder Flow for the TalentBridge recruitment application.
