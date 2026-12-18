@@ -228,8 +228,41 @@ I faced an issue while updating Priya Sharma's Application to the Interview stag
 ### Next Steps
 - Verify the Task creation.
 - Confirm the Task priority, assigned user, and due date.
+
 - Test that duplicate Tasks are not created.
 - Complete the flow testing.
 
 ### Day 6 Outcome
 Built the initial structure of an Interview Reminder Flow for the TalentBridge recruitment application.
+
+###DAY-6 Ended
+
+
+## Day 7/30 – Import Day: Your First Apex
+
+### Objective
+Import multiple Candidate records using Apex and create related Applications.
+
+### Tasks Completed
+- Enabled and opened Salesforce Developer Console.
+- Executed Apex code using Execute Anonymous.
+- Tested normal DML insert and observed the validation error.
+- Used `Database.insert(people, false)` for partial success.
+- Successfully inserted Rahul Verma and Anita Das.
+- Kiran Kumar was rejected because his experience was negative.
+- Added Kiran manually with the corrected experience of 1 year.
+- Created Applications for the three new candidates.
+- Verified the Salesforce Developer Applicant Count.
+
+### What I Learned
+- Apex is Salesforce's programming language.
+- Normal DML insert uses all-or-none behavior.
+- Database.insert with `false` allows partial success.
+- SaveResult helps identify successful and failed records.
+- Validation Rules protect Salesforce data quality.
+
+### Incident Note
+The initial candidate import failed because Kiran Kumar had negative experience, violating the Candidate validation rule. The normal insert operation rolled back all three records. I changed the code to use partial success with `Database.insert(people, false)`, which saved Rahul and Anita while rejecting Kiran. After correcting Kiran's experience to 1 year, I added him manually and created his Application.
+
+### Day 7 Outcome
+Successfully practiced Apex data insertion, partial save handling, validation errors, and creating related Application records.
