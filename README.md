@@ -266,3 +266,56 @@ The initial candidate import failed because Kiran Kumar had negative experience,
 
 ### Day 7 Outcome
 Successfully practiced Apex data insertion, partial save handling, validation errors, and creating related Application records.
+
+### DAY-7 Ended
+
+## Day 8/30 – Candidate Duplicate Checker Using Apex
+
+### Client Problem
+Recruiters were creating duplicate candidate records, sometimes using email addresses with different capitalization. This caused confusion and repeated communication with candidates.
+
+### Objective
+Build a reusable Apex class to group candidates by email and identify duplicate email addresses.
+
+### What I Built
+- Created a temporary duplicate candidate named `Priya S`.
+- Used Priya Sharma's email address in capital letters for testing.
+- Created a reusable Apex class named `CandidateDuplicates`.
+- Implemented the `byEmail()` method to group candidates by email.
+- Implemented the `duplicateEmails()` method to identify duplicate email addresses.
+- Executed the class using Execute Anonymous in Salesforce Developer Console.
+- Verified the duplicate email in the Debug Log.
+- Deleted the temporary duplicate candidate after testing.
+
+### Apex Concepts Learned
+- Apex Classes and Static Methods
+- Lists, Maps, and Sets
+- String methods: `toLowerCase()` and `trim()`
+- SOQL queries
+- Duplicate identification using Map collections
+- Debugging with `System.debug()`
+
+### Problem Faced and Solution
+The same candidate email was stored with different capitalization. A direct comparison could treat these as different values.
+
+I used `trim().toLowerCase()` to normalize email addresses before grouping them. This helped identify duplicate emails regardless of capitalization or surrounding spaces.
+
+### Bonus Learning
+- `toLowerCase()` converts email addresses to lowercase for consistent comparison.
+- `trim()` removes leading and trailing spaces.
+- `Set<String>` stores unique email addresses and avoids repeated duplicate values.
+
+### Testing and Verification
+- Apex class execution completed successfully.
+- Debug Log displayed the duplicate email:
+
+  `priya@example.com`
+
+- Temporary candidate `Priya S` was deleted.
+- Original candidate `Priya Sharma` was retained.
+
+### Day 8 Outcome
+Successfully created and tested a reusable Apex class to identify duplicate candidate email addresses using Lists, Maps, Sets, and String methods.
+
+### Next
+Day 9 – Continue building the TalentBridge Salesforce application.
