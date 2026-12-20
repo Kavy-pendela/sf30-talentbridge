@@ -319,3 +319,45 @@ Successfully created and tested a reusable Apex class to identify duplicate cand
 
 ### Next
 Day 9 – Continue building the TalentBridge Salesforce application.
+###DAY-8 Ended
+
+
+## Day 9/30 – SOQL Reporting
+
+### Objective
+Used SOQL (Salesforce Object Query Language) to retrieve and analyze TalentBridge recruitment data.
+
+### Tasks Completed
+
+- Queried open Job Openings with zero applicants.
+- Retrieved Applications in the Interview stage, including Candidate, Job Opening, and Client details.
+- Used a parent-to-child relationship query to retrieve Job Openings and their related Applications.
+- Used SOQL aggregate functions with `GROUP BY` to count Applications by Stage.
+- Used a bind variable to find Candidates with at least 2 years of experience.
+
+### Query Results
+
+- Open jobs with zero applicants: 0 records.
+- Applications in Interview stage: 0 records.
+- Parent-to-child query: 3 Job Opening records returned.
+- Application counts: Applied – 4; blank Stage – 2.
+- Bind-variable query executed successfully and returned matching Candidate records.
+
+### What I Learned
+
+- SOQL retrieves records from Salesforce objects.
+- `__r` is used to access related records through relationship queries.
+- Parent-to-child queries use child relationship names.
+- `GROUP BY` and `COUNT()` help summarize records.
+- Bind variables make queries safer and easier to maintain.
+
+### Bonus Learning
+
+Bind variables separate query values from query logic and help prevent SOQL injection.
+
+### Day 9 Outcome
+
+Practiced SOQL relationship queries, aggregate queries, and bind variables to generate useful recruitment reports.
+
+### Next
+Day 10 – Continue building the TalentBridge Salesforce application.
