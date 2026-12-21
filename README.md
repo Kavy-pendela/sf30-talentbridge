@@ -361,3 +361,35 @@ Practiced SOQL relationship queries, aggregate queries, and bind variables to ge
 
 ### Next
 Day 10 – Continue building the TalentBridge Salesforce application.
+
+### DAY-9 Ended.
+
+## Day 10/30 – The Client Sends the Sheet Again
+
+### Objective
+Practised Apex DML operations to manage candidate records and prevent duplicate records using Email as an External ID.
+
+### Tasks
+- Configured the Candidate Email field as an External ID.
+- Used `Database.upsert()` to insert new candidates and update existing candidates.
+- Updated QA Engineer applications from Applied to Screening using Apex.
+- Practised deleting a candidate using `delete`.
+- Restored a deleted candidate using `undelete` and `ALL ROWS`.
+
+### Upsert Results
+- Rahul Verma – Existing candidate updated with 2.5 years of experience.
+- Meena Iyer – New candidate created with 5 years of experience.
+
+### What I Learned
+- Upsert combines insert and update operations.
+- External IDs help Salesforce identify matching records.
+- `update` modifies existing records.
+- `delete` moves records to the Recycle Bin.
+- `undelete` restores deleted records.
+- `ALL ROWS` helps retrieve deleted records.
+
+### Day 10 Outcome
+Practised Apex DML operations for managing candidate and application records.
+
+### Next
+Day 11 – Continue building the TalentBridge Salesforce application.
