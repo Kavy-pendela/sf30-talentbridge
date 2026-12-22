@@ -393,3 +393,39 @@ Practised Apex DML operations for managing candidate and application records.
 
 ### Next
 Day 11 – Continue building the TalentBridge Salesforce application.
+
+### DAY-10 Ended.
+
+## Day 11 – Hitting the Limits | Apex Bulkification
+
+**Topics Learned:**
+- Salesforce Governor Limits
+- SOQL 101 error
+- Apex Bulkification
+- Relationship Queries
+- Set and Map Collections
+
+**What I Built:**
+1. Created a Bulk Test Job.
+2. Inserted 150 Candidate records.
+3. Inserted 150 Application records.
+4. Fixed non-bulkified Apex code using relationship queries.
+5. Practiced an alternative solution using Set and Map.
+
+**Problem Faced:**
+
+The previous developer's code executed SOQL queries inside a loop, resulting in the error:
+
+`System.LimitException: Too many SOQL queries: 101`
+
+**Solution:**
+
+Used a relationship query to retrieve Candidate experience in a single SOQL query. Also implemented Set and Map to retrieve and access Candidate records efficiently.
+
+**Biggest Learning:**
+
+Always avoid SOQL queries and DML statements inside loops. Write bulkified Apex code to handle multiple records efficiently.
+
+**Status:** Completed
+
+#PermiesIntelliSF30 #Salesforce #Apex #Bulkification
