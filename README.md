@@ -429,3 +429,30 @@ Always avoid SOQL queries and DML statements inside loops. Write bulkified Apex 
 **Status:** Completed
 
 #PermiesIntelliSF30 #Salesforce #Apex #Bulkification
+
+### DAY-11 Ended.
+
+## Day 12 – Your First Trigger
+
+### What I learned
+Today I learned how Apex Triggers and Handler Classes work in Salesforce.
+
+### What I built
+- Created an Apex Handler Class: `ApplicationTriggerHandler`.
+- Created an Apex Trigger: `ApplicationTrigger` on `Application__c`.
+- Prevented candidates from applying multiple times for the same job.
+- Automatically closed a Job Opening when an application Stage changed to Hired.
+
+### Testing
+- Tried creating a duplicate application for Arjun Reddy on QA Engineer. Salesforce blocked it with the expected error message.
+- Changed Priya Sharma's Salesforce Developer application Stage to Hired.
+- Verified that Salesforce Developer Job Opening Status changed to Closed.
+
+### Bonus Challenge
+1. Handler classes keep trigger code clean, reusable, and maintainable.
+2. `oldMap` helps identify changes between the old and new record values.
+
+### Key Learning
+Apex Triggers automate business processes, while Handler Classes keep the logic organized.
+
+**Next:** Day 13
