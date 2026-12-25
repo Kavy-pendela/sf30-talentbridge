@@ -456,3 +456,19 @@ Today I learned how Apex Triggers and Handler Classes work in Salesforce.
 Apex Triggers automate business processes, while Handler Classes keep the logic organized.
 
 **Next:** Day 13
+### DAY-12 Ended.
+
+## Day 13 – Prove It Works: Test Classes
+
+**What I completed:**
+- Created `ApplicationTriggerTest` using `@IsTest` and `@TestSetup`.
+- Tested duplicate Application prevention.
+- Tested automatic Job Opening closure when a candidate is hired.
+- Tested bulk processing with 200 Application records.
+- Successfully passed all 3 test methods with 0 failures.
+
+**Problem faced:** Initially, all three tests failed during test data setup. I added clearer error handling to identify the insertion issue and corrected the test class.
+
+**Key Learning:** Apex test classes verify trigger behaviour, help identify errors, and ensure bulk operations work correctly.
+
+**Result:** 3 tests passed, 0 failures.
