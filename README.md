@@ -472,3 +472,23 @@ Apex Triggers automate business processes, while Handler Classes keep the logic 
 **Key Learning:** Apex test classes verify trigger behaviour, help identify errors, and ensure bulk operations work correctly.
 
 **Result:** 3 tests passed, 0 failures.
+### DAY-13 Ended.
+
+## Day 14 – Apex Bulkification: Hiring Incident
+
+### Incident
+Updating 150 applications to Hired caused the Salesforce error: `Too many SOQL queries: 101`.
+
+### Root Cause
+The teammate placed SOQL queries and DML updates inside a loop, exceeding Salesforce governor limits.
+
+### Fix
+Restored the bulkified `closeFilledJobs()` method. It collects application and job IDs, performs SOQL outside loops, and updates jobs in one DML operation.
+
+### Regression Test
+Added `hiring150AtOnceClosesTheJob()` to test hiring 150 applications in one transaction.
+
+### Result
+- Apex tests: 4 passed, 0 failed.
+- Final bulk update: 150 applications successfully updated.
+- Governor-limit error resolved.
