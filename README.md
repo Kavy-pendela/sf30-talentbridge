@@ -526,3 +526,29 @@ Apex Managed Sharing allows developers to grant record-level access dynamically 
 Day 16 – Continuing my Salesforce learning journey.
 
 #PermiesIntelliSF30
+### DAY-15 Ended.
+
+## Day 16 — When Things Go Wrong
+
+### What I built
+- Created a custom Error Log object (`Error_Log__c`) with Auto Number, Source, Severity, and Message fields.
+- Created three Apex classes: `ApplicationException`, `Logger`, and `StageService`.
+- Implemented stage validation and exception handling.
+- Used a Logger class to store DML exception details in Error Log records.
+
+### Testing
+- Tested an invalid stage (`Interviewing`) and confirmed the expected `ApplicationException` message.
+- Tested a failed update using a deleted Load Test Application.
+- Confirmed the method returned `0`.
+- Verified Error Log records were created (`LOG-001` and `LOG-002`).
+
+### Problem faced and solution
+The failed update initially needed a safe way to test exception handling. I used a deleted Load Test Application record to trigger a DML exception and verified that the Logger stored the error details.
+
+### Key learning
+Learned how to handle exceptions, log technical errors, and show clear error messages without exposing technical details to users.
+
+### Next
+Day 17 — Continuing my Salesforce learning journey.
+
+#PermiesIntelliSF30
