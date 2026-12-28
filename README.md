@@ -492,3 +492,37 @@ Added `hiring150AtOnceClosesTheJob()` to test hiring 150 applications in one tra
 - Apex tests: 4 passed, 0 failed.
 - Final bulk update: 150 applications successfully updated.
 - Governor-limit error resolved.
+### DAY-14 Ended.
+
+## Day 15 – Each Client Sees Only Its Own Jobs
+
+### Objective
+Configure record-level security so the Hiring Manager can access only Nimbus Software's Job Openings and cannot access Orbit Fintech's jobs.
+
+### What I Built
+- Configured Job Opening Organization-Wide Defaults (OWD) to Private.
+- Created a custom Apex Sharing Reason: Hiring Manager.
+- Added a Hiring Manager lookup field to the Account object.
+- Assigned the Hiring Manager to Nimbus Software and left Orbit Fintech unassigned.
+- Created the `JobSharing` Apex class to share Job Opening records programmatically.
+
+### Testing Results
+- Salesforce Developer – Nimbus Software: Read access granted.
+- Java Lead – Nimbus Software: Read access granted.
+- QA Engineer – Orbit Fintech: No access.
+- Bulk Test Job – Orbit Fintech: No access.
+- Verified access using `UserRecordAccess`.
+- Verified the Hiring Manager's Job Openings list.
+
+### Problem Faced and Solution
+Initially, the Hiring Manager could not access the Nimbus Software Job Openings. I checked the user assignment, Account lookup, Apex sharing logic, and record-level access. I corrected the Hiring Manager assignment and reran the sharing class.
+
+The final access test confirmed that Nimbus jobs were visible and Orbit jobs remained inaccessible.
+
+### Key Learning
+Apex Managed Sharing allows developers to grant record-level access dynamically using custom sharing reasons while maintaining a private sharing model.
+
+### Next
+Day 16 – Continuing my Salesforce learning journey.
+
+#PermiesIntelliSF30
