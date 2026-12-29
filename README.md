@@ -552,3 +552,31 @@ Learned how to handle exceptions, log technical errors, and show clear error mes
 Day 17 — Continuing my Salesforce learning journey.
 
 #PermiesIntelliSF30
+### DAY-17 Ended
+
+## Day 17 — Settings the Client Can Change
+
+### What I Built
+- Created the `Recruiting_Setting__mdt` Custom Metadata Type.
+- Added `Max_Active_Applications__c` and `Stale_After_Days__c` fields.
+- Created the Default configuration record.
+- Built the `RecruitingSettings` Apex class to read settings safely.
+- Added `limitActiveApplications()` to `ApplicationTriggerHandler`.
+- Updated `ApplicationTrigger` to enforce the active application limit before insert.
+
+### Testing
+- Set Max Active Applications to 1.
+- Tested Arjun Reddy's application for Admin Consultant while he already had an active QA Engineer application.
+- Salesforce correctly blocked the second application with the error:
+  `This candidate already has 1 active applications (limit 1).`
+
+### Problem Faced and Solution
+Initially, the limit was 3 because the Default Custom Metadata record was missing, so the Apex fallback value was used. I created the Default record and set the limit to 1. The validation then worked correctly.
+
+### Key Learning
+Custom Metadata allows business settings to be changed without modifying Apex code.
+
+### Bonus Learning
+Custom Metadata records can be deployed with the application, making configuration easier to move between environments compared with hard-coded constants.
+
+**Next:** Day 18 — Salesforce 30-Day Challenge.
