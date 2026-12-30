@@ -580,3 +580,31 @@ Custom Metadata allows business settings to be changed without modifying Apex co
 Custom Metadata records can be deployed with the application, making configuration easier to move between environments compared with hard-coded constants.
 
 **Next:** Day 18 — Salesforce 30-Day Challenge.
+
+### DAY-17 Ended.
+
+
+## Day 18 — Work in the Background
+
+### What I Built
+- Created a Profile Score field on the Candidate object.
+- Developed the `CandidateScoringJob` Apex class using the Queueable interface.
+- Calculated candidate scores based on email, phone, experience, and applications.
+- Created `CandidateTrigger` to automatically enqueue the scoring job after a new candidate is inserted.
+
+### Testing
+- Executed the Queueable job manually using `System.enqueueJob()`.
+- Verified the job status as Completed in Apex Jobs.
+- Checked candidate Profile Scores, including 75 and 100.
+- Implemented automatic scoring for newly created candidates.
+
+### Problem Faced and Solution
+Initially, Salesforce displayed `Variable does not exist: Profile_Score__c` because the Profile Score field had not been created. I created the Number field with the correct API name and successfully executed the Queueable job.
+
+### Key Learning
+Queueable Apex allows time-consuming processing to run asynchronously in the background, improving the user experience.
+
+### Bonus Learning
+The trigger runs after insert to avoid repeatedly enqueueing the scoring job when the job itself updates the candidate's Profile Score.
+
+**Next:** Day 19 — Salesforce 30-Day Challenge.
