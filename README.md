@@ -608,3 +608,36 @@ Queueable Apex allows time-consuming processing to run asynchronously in the bac
 The trigger runs after insert to avoid repeatedly enqueueing the scoring job when the job itself updates the candidate's Profile Score.
 
 **Next:** Day 19 — Salesforce 30-Day Challenge.
+### DAY-18 Ended.
+
+## Day 19 — Batch Apex and Scheduled Apex
+
+### What I Built
+- Created an `Is_Stale__c` checkbox field on the Application object.
+- Developed the `StaleApplicationBatch` Apex class implementing `Database.Batchable<SObject>` and `Schedulable`.
+- Used Batch Apex to identify inactive applications based on the `Stale_After_Days__c` Custom Metadata setting.
+- Updated stale applications by checking the Is Stale checkbox.
+- Scheduled the batch to run every night at 2 AM using a cron expression.
+
+### Testing and Verification
+- Set Stale After Days to 0 for testing.
+- Executed the batch using `Database.executeBatch()`.
+- Verified that the Apex Job completed successfully.
+- Confirmed that active applications were marked as stale and Hired applications were excluded.
+- Restored Stale After Days to 14.
+- Scheduled the nightly job and verified its state as Waiting.
+
+### Problem Faced and Solution
+- Initially, I was unsure how to verify whether the batch updated the records.
+- Used SOQL and Developer Console debug logs to check the Is Stale values.
+- Confirmed that the batch updated the expected applications.
+
+### Bonus Challenge
+- Understood the cron expression `0 0 2 * * ?` for running a job every day at 2 AM.
+- Learned the weekday 7 AM expression: `0 0 7 ? * MON-FRI`.
+
+### Key Learning
+Learned how Batch Apex processes large volumes of records and how Scheduled Apex automates recurring background jobs.
+
+### Next Step
+Day 20 — Talking to Other Systems.
