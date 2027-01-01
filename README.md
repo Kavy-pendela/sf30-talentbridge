@@ -641,3 +641,30 @@ Learned how Batch Apex processes large volumes of records and how Scheduled Apex
 
 ### Next Step
 Day 20 — Talking to Other Systems.
+### DAY-19 Ended.
+
+
+## Day 20 – Talking to Other Systems (Apex HTTP Callout)
+
+### What I learned and built
+- Created Candidate fields for PIN Code, City, and State.
+- Configured Remote Site Settings to allow access to the India Postal PIN Code API.
+- Created the `PinCodeService` Apex class to make an HTTP GET callout.
+- Retrieved City and State details using an Indian PIN code.
+- Created `PinCodeServiceTest` using `HttpCalloutMock` to test API responses without making a real internet call.
+- Tested both successful responses and unknown PIN-code exception handling.
+
+### Testing
+- Tested PIN code `500081`.
+- Expected City: Hyderabad.
+- Expected State: Telangana.
+- Both test scenarios produced the expected results.
+
+### Problem faced and solution
+I needed to test an external API without depending on an actual internet connection during Apex tests. I solved this by implementing `HttpCalloutMock` and creating mock responses for successful and empty PostOffice results.
+
+### Key learning
+Learned how Apex HTTP callouts integrate Salesforce with external REST APIs and how mock callouts make testing reliable.
+
+### Next
+Day 21 – Continuing the Salesforce 30-Day Challenge.
