@@ -668,3 +668,27 @@ Learned how Apex HTTP callouts integrate Salesforce with external REST APIs and 
 
 ### Next
 Day 21 – Continuing the Salesforce 30-Day Challenge.
+### DAY-21 Ended.
+
+## Day 21 – Break-Fix Lab: The Job That Never Ran
+
+**Objective:** Identify and fix silent Batch Apex failures.
+
+### What I worked on
+- Reproduced a batch failure by clearing the Stale After Days Custom Metadata field.
+- Investigated the failure using Salesforce Apex Jobs.
+- Updated RecruitingSettings with null-safe fallback values.
+- Learned to monitor batch jobs and log failures using AsyncApexJob and Error_Log__c.
+
+### Problem faced
+The batch failed with `Attempt to de-reference a null object` because the Stale After Days configuration was empty.
+
+### Solution
+Added fallback values in RecruitingSettings:
+- Max Active Applications: 3
+- Stale After Days: 14
+
+### Key Learning
+Reliable Salesforce automation requires proper configuration handling, error logging, and job monitoring.
+
+**Status:** Day 21 completed.
